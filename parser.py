@@ -23,13 +23,17 @@ key_jsonpath_mapping = {}
 
     
 def checkIfWeirdYAML(yaml_script):
-    '''
-    to filter invalid YAMLs such as ./github/workflows/ 
-    '''
+    """
+    Check whether the given path matches a weird YAML path.
+    """
+    if not isinstance(yaml_script, str):
+        return False
+
     val = False
-    if ( any(x_ in yaml_script for x_ in constants.WEIRD_PATHS  ) ):
-        val = True 
-    return val 
+    if any(x_ in yaml_script for x_ in constants.WEIRD_PATHS):
+        val = True
+
+    return val
 
 
 def keyMiner(dic_, value):
@@ -128,9 +132,24 @@ def getValsFromKey(dict_, target, list_holder  ):
                         getValsFromKey(ls, target, list_holder)
 
 def checkIfValidHelm(path_script):
-    val_ret = False 
-    if ( (constants.HELM_KW in path_script) or (constants.CHART_KW in path_script) or (constants.SERVICE_KW in path_script) or (constants.INGRESS_KW in path_script)  or(constants.HELM_DEPLOY_KW in path_script) or (constants.CONFIG_KW in path_script) )  and (constants.VALUE_KW in path_script) :
-        val_ret = True 
+    if not isinstance(path_script, str):
+        return False
+
+    val_ret = False
+
+    if (
+        (
+            (constants.HELM_KW in path_script)
+            or (constants.CHART_KW in path_script)
+            or (constants.SERVICE_KW in path_script)
+            or (constants.INGRESS_KW in path_script)
+            or (constants.HELM_DEPLOY_KW in path_script)
+            or (constants.CONFIG_KW in path_script)
+        )
+        and (constants.VALUE_KW in path_script)
+    ):
+        val_ret = True
+
     return val_ret
 
 def readYAMLAsStr( path_script ):
