@@ -14,6 +14,7 @@ import pathlib as pl
 import re
 import subprocess
 import os
+from forensics import forensic_log
 
 #update basepath
 base_path = r" "

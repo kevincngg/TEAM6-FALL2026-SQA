@@ -1,0 +1,545 @@
+{
+  "total_tests": 1000,
+  "failures": [
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-373",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "353",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "133",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-547",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "542",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "770",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-204",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "212",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-334",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-167",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "520",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "80",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "613",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "908",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "487",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "584",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "559",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-369",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "-134",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfWeirdYAML",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "-837",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "260",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "-553",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "940",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "329",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "-755",
+      "error": "argument of type 'int' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "None",
+      "error": "argument of type 'NoneType' is not iterable",
+      "error_type": "TypeError"
+    },
+    {
+      "function": "checkIfValidHelm",
+      "input": "True",
+      "error": "argument of type 'bool' is not iterable",
+      "error_type": "TypeError"
+    }
+  ]
+}
