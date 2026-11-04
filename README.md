@@ -1,6 +1,6 @@
 # TEAM6-FALL2026-SQA
 
-#Team Members:
+Team Members:
 Kevin Ng
 Caroline Duncan
 Kade Nelson
