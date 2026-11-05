@@ -27,13 +27,13 @@ Our testing included randomly generated strings, numeric values, empty values, a
 
 - Total fuzz tests executed: 1,000
 - Number of failures observed: 90 during the initial execution
-- Confirmed bugs discovered: 2 potential input-validation defects affecting checkIfWeirdYAML() and checkIfValidHelm()
+- Bugs discovered: 2 input-validation defects affecting `checkIfWeirdYAML()` and `checkIfValidHelm()`
 
-During our initial fuzz testing, we executed 1,000 test cases across 10 Python functions. The testing identified 90 exceptions involving two functions in parser.py.
+During our initial fuzz testing, we executed 1,000 test cases across 10 Python functions. The testing identified 90 exceptions involving two functions in `parser.py`.
 
-These exceptions occurred when the functions received unexpected inputs such as None, integers, and booleans. Both functions attempted to perform membership checks on unsupported data types, resulting in TypeError exceptions.
+These exceptions occurred when the functions received unexpected inputs such as `None`, integers, and booleans. Both functions attempted to perform membership checks on unsupported data types, resulting in `TypeError` exceptions.
 
-We addressed these issues by adding input validation using isinstance() to check whether the input was a string before processing it. Unsupported input types now return False instead of causing an exception.
+We addressed these issues by adding input validation using `isinstance()` to check whether the input was a string before processing it. Unsupported input types now return `False` instead of causing an exception.
 
 After implementing these changes, our latest GitHub Actions workflow completed successfully.
 
@@ -43,15 +43,15 @@ After implementing these changes, our latest GitHub Actions workflow completed s
 
 - **Input:** Unexpected data types such as `None`, integers, and booleans.
 - **Expected Behavior:** The function should handle unsupported inputs without causing an exception.
-- **Actual Behavior:** The function raised a `TypeError`.
-- **Resolution:** Added input validation using `isinstance()`.
+- **Actual Behavior:** The function raised a `TypeError` when performing a membership check on an unsupported data type.
+- **Resolution:** Added input validation using `isinstance()` to verify that the input is a string before processing it.
 
 **Bug 2: checkIfValidHelm()**
 
 - **Input:** Unexpected data types such as `None`, integers, and booleans.
 - **Expected Behavior:** The function should handle unsupported inputs without causing an exception.
-- **Actual Behavior:** The function raised a `TypeError`.
-- **Resolution:** Added input validation using `isinstance()`.
+- **Actual Behavior:** The function raised a `TypeError` when performing a membership check on an unsupported data type.
+- **Resolution:** Added input validation using `isinstance()` to verify that the input is a string before processing it.
 
 These two bugs demonstrated how fuzz testing can identify input-validation issues that might not be discovered through normal testing.
 
@@ -59,7 +59,7 @@ These two bugs demonstrated how fuzz testing can identify input-validation issue
 
 We implemented forensic logging to monitor the execution of 10 functions in the project.
 
-We used Python's logging module to record function execution, timestamps, execution duration, and exceptions.
+We used Python's `logging` module to record function execution, timestamps, execution duration, and exceptions.
 
 This allowed us to better understand how the code behaved during testing and provided information that could help with debugging.
 
@@ -79,9 +79,7 @@ Our CI workflow performs the following activities:
 
 ### CI Results
 
-We integrated GitHub Actions into our project to automatically run software quality assurance checks whenever changes were pushed to the repository.
-
-During our initial execution, the workflow failed because fuzz.py detected 90 exceptions across 1,000 test cases. These exceptions occurred in checkIfWeirdYAML() and checkIfValidHelm() due to unexpected input types.
+During our initial execution, the workflow failed because `fuzz.py` detected 90 exceptions across 1,000 test cases. These exceptions occurred in `checkIfWeirdYAML()` and `checkIfValidHelm()` due to unexpected input types.
 
 After identifying these issues, we modified both functions to validate their inputs before performing membership checks. We then committed and pushed the updated code to GitHub, which automatically triggered another workflow execution.
 
@@ -101,22 +99,31 @@ The following files provide evidence of our testing:
 
 ### Forensic Logging Evidence
 
-We used Python's logging module to record function execution, timestamps, execution duration, and exceptions. The generated logs provided information about how our functions behaved during testing.
+We used Python's `logging` module to record function execution, timestamps, execution duration, and exceptions. The generated logs provided information about how our functions behaved during testing.
 
 The following files demonstrate our implementation:
 
 - [Forensic Logging Screenshot](SQA_EVIDENCE/forensics_execution.png)
 - [Forensic Log Sample](SQA_EVIDENCE/forensics_sample.log)
 
+### Continuous Integration Evidence
+
+We collected screenshots of our GitHub Actions workflow to demonstrate how automated testing detected issues and verified our changes.
+
+The following files provide evidence of our continuous integration:
+
+- [Initial Failed Workflow](SQA_EVIDENCE/ci_failed.png)
+- [Successful Workflow](SQA_EVIDENCE/ci_success.png)
+
 ## 5. Challenges Encountered
 
-One of the main challenges we encountered was handling unexpected input types during fuzz testing. During our first execution, fuzz.py identified 90 exceptions involving two functions in parser.py. These functions expected strings but received values such as None, integers, and booleans, which caused TypeError exceptions.
+One of the main challenges we encountered was handling unexpected input types during fuzz testing. During our first execution, `fuzz.py` identified 90 exceptions involving two functions in `parser.py`. These functions expected strings but received values such as `None`, integers, and booleans, which caused `TypeError` exceptions.
 
-To address this, we added input validation using isinstance() to check the input type before processing it. This allowed the functions to handle unsupported inputs without crashing.
+To address this, we added input validation using `isinstance()` to check the input type before processing it. This allowed the functions to handle unsupported inputs without crashing.
 
 Another challenge was integrating our fuzz testing into GitHub Actions. Our initial workflow failed because the fuzz testing script returned a nonzero exit code when exceptions were discovered. We used the workflow logs to identify the failing functions, make the necessary changes, and run the tests again.
 
-We also had to understand how to integrate forensic logging into an existing codebase without changing the original functionality. Using Python's logging module helped us record function execution, timestamps, execution times, and exceptions.
+We also had to understand how to integrate forensic logging into an existing codebase without changing the original functionality. Using Python's `logging` module helped us record function execution, timestamps, execution times, and exceptions.
 
 Overall, these challenges helped us better understand how fuzz testing, forensic logging, and continuous integration can work together to identify and resolve software quality issues.
 
