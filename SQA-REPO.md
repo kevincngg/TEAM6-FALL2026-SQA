@@ -104,7 +104,7 @@ We used Python's `logging` module to record function execution, timestamps, exec
 The following files demonstrate our implementation:
 
 - [Forensic Logging Screenshot](SQA_EVIDENCE/forensics_execution.png)
-- [Forensic Log Sample](SQA_EVIDENCE/forensics_sample.log)
+- [Complete Forensic Execution Log](SQA_EVIDENCE/forensics_execution_full.log)
 
 ### Continuous Integration Evidence
 
