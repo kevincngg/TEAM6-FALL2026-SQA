@@ -21,7 +21,7 @@ base_path = r" "
 
 key_jsonpath_mapping = {}
 
-    
+@forensic_log
 def checkIfWeirdYAML(yaml_script):
     """
     Check whether the given path matches a weird YAML path.
@@ -131,6 +131,7 @@ def getValsFromKey(dict_, target, list_holder  ):
                     for ls in value:
                         getValsFromKey(ls, target, list_holder)
 
+@forensic_log
 def checkIfValidHelm(path_script):
     if not isinstance(path_script, str):
         return False

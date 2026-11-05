@@ -83,6 +83,7 @@ def isValidUserName(uName):
         valid = False   
     return valid
 
+@forensic_log
 def isValidPasswordName(pName): 
     valid = True
     if (isinstance( pName , str)  ): 
@@ -94,6 +95,7 @@ def isValidPasswordName(pName):
         valid = False               
     return valid
 
+@forensic_log
 def isValidKey(keyName): 
     valid = False 
     if ( isinstance( keyName, str )  ):
@@ -105,6 +107,7 @@ def isValidKey(keyName):
         valid = False                      
     return valid    
 
+@forensic_log
 def checkIfValidSecret(single_config_val):
     flag2Ret = False 
     # print(type( single_config_val ), single_config_val  )
@@ -120,6 +123,7 @@ def checkIfValidSecret(single_config_val):
         flag2Ret = False 
     return flag2Ret
 
+@forensic_log
 def scanUserName(k_ , val_lis ):
     hard_coded_unames = []
     if isinstance(k_, str):
@@ -133,6 +137,7 @@ def scanUserName(k_ , val_lis ):
                 hard_coded_unames.append( val_ )
     return hard_coded_unames
 
+@forensic_log
 def scanPasswords(k_ , val_lis ):
     hard_coded_pwds = []
     if isinstance(k_, str):
@@ -143,7 +148,7 @@ def scanPasswords(k_ , val_lis ):
                 hard_coded_pwds.append( val_ )
     return hard_coded_pwds
 
-
+@forensic_log
 def checkIfValidKeyValue(single_config_val):
     flag2Ret = False 
     if ( isinstance( single_config_val, str ) ):
@@ -151,6 +156,7 @@ def checkIfValidKeyValue(single_config_val):
             flag2Ret = True 
     return flag2Ret
 
+@forensic_log
 def scanKeys(k_, val_lis):
     hard_coded_keys = []
     if isinstance(k_, str):
