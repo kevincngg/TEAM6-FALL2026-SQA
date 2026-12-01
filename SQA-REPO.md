@@ -95,6 +95,7 @@ The following files provide evidence of our testing:
 
 - [Initial Fuzz Execution](SQA_EVIDENCE/fuzz_execution.png)
 - [Initial Fuzz Results](SQA_EVIDENCE/fuzz_results_before_fix.json)
+- [Updated Fuzz Results](SQA_EVIDENCE/fuzz_results.json)
 
 ### Forensic Logging Evidence
 
