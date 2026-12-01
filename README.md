@@ -2,7 +2,7 @@
 
 ## Team Members
 - Kevin Ng
-- 
+- Kade Nelson
 - 
 - 
 
