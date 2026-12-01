@@ -4,7 +4,7 @@
 - Kevin Ng
 - Kade Nelson
 - Caroline Duncan
-- 
+- Ryan Nguyen
 
 ## Project Description
 This repository contains our Software Quality Assurance
