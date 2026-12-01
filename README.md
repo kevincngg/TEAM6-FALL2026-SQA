@@ -2,9 +2,9 @@
 
 ## Team Members
 - Kevin Ng
-- Caroline Duncan
-- Kade Nelson
-- Ryan Nguyen
+- 
+- 
+- 
 
 ## Project Description
 This repository contains our Software Quality Assurance
