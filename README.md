@@ -3,7 +3,7 @@
 ## Team Members
 - Kevin Ng
 - Kade Nelson
-- 
+- Caroline Duncan
 - 
 
 ## Project Description
